@@ -1,0 +1,6 @@
+Prefix(:=<https://example.org/vocab#>)
+Ontology(
+    Declaration(Class(:A))
+    Declaration(Class(:B))
+    SubClassOf(:A :B)
+)

@@ -1,0 +1,9 @@
+Prefix(:=<urn:example:influenza#>)
+Ontology(
+    Declaration(Class(:ReturnSoldiers))
+    Declaration(Class(:CiviliansNoExp))
+    Declaration(Class(:Influenza))
+    Declaration(ObjectProperty(:diagWith))
+    SubClassOf(:ReturnSoldiers ObjectSomeValuesFrom(:diagWith :Influenza))
+    SubClassOf(:CiviliansNoExp ObjectAllValuesFrom(:diagWith ObjectComplementOf(:Influenza)))
+)

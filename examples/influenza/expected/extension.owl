@@ -1,0 +1,30 @@
+Prefix(:=<urn:unnamed:ontology#ont91403070221170#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<urn:unnamed:ontology#ont91403070221170>
+
+Declaration(Class(<urn:definitorial-abduction:fresh:0#_u0>))
+Declaration(Class(<urn:example:influenza#Influenza>))
+Declaration(Class(<urn:example:influenza#ReturnSoldiers>))
+Declaration(ObjectProperty(<urn:example:influenza#diagWith>))
+
+############################
+#   Classes
+############################
+
+# Class: <urn:definitorial-abduction:fresh:0#_u0> (<urn:definitorial-abduction:fresh:0#_u0>)
+
+SubClassOf(<urn:definitorial-abduction:fresh:0#_u0> <urn:example:influenza#Influenza>)
+SubClassOf(<urn:definitorial-abduction:fresh:0#_u0> ObjectSomeValuesFrom(ObjectInverseOf(<urn:example:influenza#diagWith>) <urn:example:influenza#ReturnSoldiers>))
+
+# Class: <urn:example:influenza#ReturnSoldiers> (<urn:example:influenza#ReturnSoldiers>)
+
+SubClassOf(<urn:example:influenza#ReturnSoldiers> ObjectSomeValuesFrom(<urn:example:influenza#diagWith> <urn:definitorial-abduction:fresh:0#_u0>))
+
+
+)

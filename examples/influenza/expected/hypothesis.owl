@@ -1,0 +1,24 @@
+Prefix(:=<urn:unnamed:ontology#ont91403070221169#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<urn:unnamed:ontology#ont91403070221169>
+
+Declaration(Class(<urn:definitorial-abduction:fresh:0#_u0>))
+Declaration(Class(<urn:example:influenza#DeadYoungAdults>))
+Declaration(ObjectProperty(<urn:example:influenza#diagWith>))
+
+############################
+#   Classes
+############################
+
+# Class: <urn:example:influenza#DeadYoungAdults> (<urn:example:influenza#DeadYoungAdults>)
+
+SubClassOf(<urn:example:influenza#DeadYoungAdults> ObjectAllValuesFrom(<urn:example:influenza#diagWith> <urn:definitorial-abduction:fresh:0#_u0>))
+
+
+)
